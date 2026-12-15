@@ -1,9 +1,9 @@
 cask "nocom" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "f24b303cb995a8dcec7b4e0389ff81623810f7141a6fc1634f67f24c081e6485",
-         intel: "2ba9b6c77371c0e903fac60dfa10fb2c183eec1bdc91a96be92db070f8d11454"
+  version "0.8.0"
+  sha256 arm:   "6493c9411cf6c873822e3d0bb3f76ba511cdc6d90e7e6345497b207b205d89b9",
+         intel: "08d1fa3829f389acf5859ebd8290752a0d94f46d30ee6ae7571df5b51b3ec8df"
 
   url "https://github.com/Zheonatan/nocom/releases/download/v#{version}/NoCom_#{version}_#{arch}.dmg"
   name "NoCom"
